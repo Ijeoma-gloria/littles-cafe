@@ -1,5 +1,451 @@
 <!DOCTYPE html>
-<html><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Menu | Littles Café</title><link href="styles.css" rel="stylesheet"/></head><body><div class="spotlight" id="holidaySpotlight"><div class="wrap spotlightIn"><span><strong>Christmas specials coming soon.</strong> Be first to hear when they land.</span><button class="waitlistBtn" type="button" id="waitlistOpen">Join the waitlist</button><button class="spotlightClose" type="button" aria-label="Close Christmas specials banner">×</button></div></div><div class="waitlistModal" id="waitlistModal" aria-hidden="true"><div class="waitlistCard"><button class="waitlistClose" type="button" aria-label="Close waitlist">×</button><div class="eyebrow">Christmas at Littles</div><h2>Join the waitlist.</h2><p>We’ll let you know when the Christmas specials are ready.</p><form id="waitlistForm"><label>Email address<input required type="email" name="email" placeholder="you@example.com"></label><button class="btn" type="submit">Join waitlist</button></form><div class="waitlistSuccess" hidden><h3>You’re on the list ✨</h3><p>We’ll save your spot for the Christmas specials announcement.</p></div></div></div><header class="nav"><div class="wrap navin"><a class="logo" href="index.html"><img src="assets/Littles cafe logo .png"/></a><nav class="links"><a href="menu.html">Menu</a><a href="play.html">Play</a><a href="activities.html">Activities</a><a href="shop.html">Shop</a><a href="about.html">About</a><a class="btn" href="visit.html">Plan Your Visit</a></nav><button class="menuBtn">☰</button></div></header><main><div class="colourHero tomatoHero"><div class="wrap"><div class="eyebrow">The menu</div><h1>Little appetites. Big choice.</h1><p>Food children recognise, with playful details, balanced sides and grown-up options for the people who brought them.</p></div></div><section><div class="wrap"><div class="filter" id="menuFilter"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Breakfast">Breakfast</button><button class="chip" data-filter="Mains">Mains</button><button class="chip" data-filter="Dips">Dips</button><button class="chip" data-filter="Small bites">Small bites</button><button class="chip" data-filter="Treats">Treats</button><button class="chip" data-filter="Drinks">Drinks</button><button class="chip" data-filter="Grown-ups">Grown-ups</button><button class="chip" data-filter="Grown-up drinks">Grown-up drinks</button></div><div class="grid3" id="menuGrid"><article class="card menuCard reveal" data-category="Breakfast"><img alt="Happy Waffle" src="assets/Sponge_waffle_with_fruit_and_cd254bee_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Breakfast</span><strong>₦5,800</strong></div><h3>Happy Waffle</h3><p>Golden waffle, berries, banana and yoghurt.</p><button class="textBtn quickDetail" data-cat="Breakfast" data-desc="Golden waffle, berries, banana and yoghurt." data-img="assets/Sponge_waffle_with_fruit_and_cd254bee_2K.jpg" data-name="Happy Waffle" data-price="₦5,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Breakfast"><img alt="Sunshine Omelette" src="assets/Creating_periwinkle_blue_omelett…_49cdd772_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Breakfast</span><strong>₦5,400</strong></div><h3>Sunshine Omelette</h3><p>Soft veggie omelette, toast fingers, avocado and berries.</p><button class="textBtn quickDetail" data-cat="Breakfast" data-desc="Soft veggie omelette, toast fingers, avocado and berries." data-img="assets/Creating_periwinkle_blue_omelett…_49cdd772_2K.jpg" data-name="Sunshine Omelette" data-price="₦5,400">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Breakfast"><img alt="Pancake Pops" src="assets/Pancake_pops_on_plate_75456617_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Breakfast</span><strong>₦4,800</strong></div><h3>Pancake Pops</h3><p>Mini pancake pops with fruit and yoghurt dip.</p><button class="textBtn quickDetail" data-cat="Breakfast" data-desc="Mini pancake pops with fruit and yoghurt dip." data-img="assets/Pancake_pops_on_plate_75456617_2K.jpg" data-name="Pancake Pops" data-price="₦4,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Breakfast"><img alt="Egg &amp; Veggie Muffins" src="assets/Egg_muffins_and_toast_breakfast_03a15fa3_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Breakfast</span><strong>₦5,200</strong></div><h3>Egg &amp; Veggie Muffins</h3><p>Baked egg muffins, fruit and star toast.</p><button class="textBtn quickDetail" data-cat="Breakfast" data-desc="Baked egg muffins, fruit and star toast." data-img="assets/Egg_muffins_and_toast_breakfast_03a15fa3_2K.jpg" data-name="Egg &amp; Veggie Muffins" data-price="₦5,200">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Mains"><img alt="Little Bear Burger" src="assets/Bear burger.jpg"/><div class="cardBody"><div class="menuMeta"><span>Mains</span><strong>₦7,500</strong></div><h3>Little Bear Burger</h3><p>Grilled chicken burger, wedges and crunchy veg.</p><button class="textBtn quickDetail" data-cat="Mains" data-desc="Grilled chicken burger, wedges and crunchy veg." data-img="assets/Bear burger.jpg" data-name="Little Bear Burger" data-price="₦7,500">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Mains"><img alt="Jollof &amp; Chicken" src="assets/Jollof_rice_on_blue_plate_f118d44a_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Mains</span><strong>₦7,000</strong></div><h3>Jollof &amp; Chicken</h3><p>Jollof rice, grilled chicken and sweet vegetables.</p><button class="textBtn quickDetail" data-cat="Mains" data-desc="Jollof rice, grilled chicken and sweet vegetables." data-img="assets/Jollof_rice_on_blue_plate_f118d44a_2K.jpg" data-name="Jollof &amp; Chicken" data-price="₦7,000">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Mains"><img alt="Rainbow Pasta" src="assets/Green_bowl_with_pasta_dish_e035056a_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Mains</span><strong>₦6,800</strong></div><h3>Rainbow Pasta</h3><p>Tri-colour pasta, tomato vegetables and chicken meatballs.</p><button class="textBtn quickDetail" data-cat="Mains" data-desc="Tri-colour pasta, tomato vegetables and chicken meatballs." data-img="assets/Green_bowl_with_pasta_dish_e035056a_2K.jpg" data-name="Rainbow Pasta" data-price="₦6,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Mains"><img alt="Chicken Pockets" src="assets/Chicken_pockets_on_ceramic_plate_c0315cf4_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Mains</span><strong>₦6,500</strong></div><h3>Chicken Pockets</h3><p>Wholegrain pockets with chicken, avocado, corn and vegetables.</p><button class="textBtn quickDetail" data-cat="Mains" data-desc="Wholegrain pockets with chicken, avocado, corn and vegetables." data-img="assets/Chicken_pockets_on_ceramic_plate_c0315cf4_2K.jpg" data-name="Chicken Pockets" data-price="₦6,500">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Mains"><img alt="Garden Pizza" src="assets/Mini_pizza_on_plate_d11b4d19_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Mains</span><strong>₦6,900</strong></div><h3>Garden Pizza</h3><p>Kid-sized vegetable and chicken pizza.</p><button class="textBtn quickDetail" data-cat="Mains" data-desc="Kid-sized vegetable and chicken pizza." data-img="assets/Mini_pizza_on_plate_d11b4d19_2K.jpg" data-name="Garden Pizza" data-price="₦6,900">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Dips"><img alt="Yammy Sticks" src="assets/Arranging_yam_sticks_and_food_4e1871d6_2K(2).jpg"/><div class="cardBody"><div class="menuMeta"><span>Dips</span><strong>₦5,900</strong></div><h3>Yammy Sticks</h3><p>Crispy yam sticks, chicken bites, corn and tomato dip.</p><button class="textBtn quickDetail" data-cat="Dips" data-desc="Crispy yam sticks, chicken bites, corn and tomato dip." data-img="assets/Arranging_yam_sticks_and_food_4e1871d6_2K(2).jpg" data-name="Yammy Sticks" data-price="₦5,900">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Dips"><img alt="Dodo Dippers" src="assets/Food_arrangement_on_ceramic_plate_b1e52f21_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Dips</span><strong>₦5,800</strong></div><h3>Dodo Dippers</h3><p>Golden plantain dippers with chicken and two dips.</p><button class="textBtn quickDetail" data-cat="Dips" data-desc="Golden plantain dippers with chicken and two dips." data-img="assets/Food_arrangement_on_ceramic_plate_b1e52f21_2K.jpg" data-name="Dodo Dippers" data-price="₦5,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Dips"><img alt="Veggie Pops" src="assets/Sweetcorn_flowers_with_tomato_dip_8f00ccd3_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Dips</span><strong>₦3,800</strong></div><h3>Veggie Pops</h3><p>Baked sweetcorn and vegetable bites with yoghurt-herb dip.</p><button class="textBtn quickDetail" data-cat="Dips" data-desc="Baked sweetcorn and vegetable bites with yoghurt-herb dip." data-img="assets/Sweetcorn_flowers_with_tomato_dip_8f00ccd3_2K.jpg" data-name="Veggie Pops" data-price="₦3,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Dips"><img alt="Little Dip Board" src="assets/Platter_of_dips_with_pita_a3852512_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Dips</span><strong>₦5,200</strong></div><h3>Little Dip Board</h3><p>Pita, veggie bites, plantain and three colourful dips.</p><button class="textBtn quickDetail" data-cat="Dips" data-desc="Pita, veggie bites, plantain and three colourful dips." data-img="assets/Platter_of_dips_with_pita_a3852512_2K.jpg" data-name="Little Dip Board" data-price="₦5,200">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Small bites"><img alt="Cheesy Dodo Bites" src="assets/Cheesy_Dodo_Bites_with_dip_95b1b89f_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Small bites</span><strong>₦3,600</strong></div><h3>Cheesy Dodo Bites</h3><p>Plantain rounds with a warm cheesy centre.</p><button class="textBtn quickDetail" data-cat="Small bites" data-desc="Plantain rounds with a warm cheesy centre." data-img="assets/Cheesy_Dodo_Bites_with_dip_95b1b89f_2K.jpg" data-name="Cheesy Dodo Bites" data-price="₦3,600">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Small bites"><img alt="Mini Churros" src="assets/Churros_served_with_dipping_sauces_9ace0aa6_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Small bites</span><strong>₦3,900</strong></div><h3>Mini Churros</h3><p>Cinnamon churro bites with chocolate and berry yoghurt dips.</p><button class="textBtn quickDetail" data-cat="Small bites" data-desc="Cinnamon churro bites with chocolate and berry yoghurt dips." data-img="assets/Churros_served_with_dipping_sauces_9ace0aa6_2K.jpg" data-name="Mini Churros" data-price="₦3,900">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Small bites"><img alt="Fruit Pops" src="assets/Fruit_pops_on_plate_98fecf8f_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Small bites</span><strong>₦3,200</strong></div><h3>Fruit Pops</h3><p>Frozen real-fruit pops in three flavours.</p><button class="textBtn quickDetail" data-cat="Small bites" data-desc="Frozen real-fruit pops in three flavours." data-img="assets/Fruit_pops_on_plate_98fecf8f_2K.jpg" data-name="Fruit Pops" data-price="₦3,200">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Treats"><img alt="Mini Donuts" src="assets/Mini_donuts_on_ceramic_plate_87b41558_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Treats</span><strong>₦4,200</strong></div><h3>Mini Donuts</h3><p>A colourful four-donut plate.</p><button class="textBtn quickDetail" data-cat="Treats" data-desc="A colourful four-donut plate." data-img="assets/Mini_donuts_on_ceramic_plate_87b41558_2K.jpg" data-name="Mini Donuts" data-price="₦4,200">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Treats"><img alt="Brownie &amp; Berries" src="assets/Brownie_bite_with_vanilla_yoghurt_6aceeeb1_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Treats</span><strong>₦4,600</strong></div><h3>Brownie &amp; Berries</h3><p>Warm brownie bites, vanilla scoop and berries.</p><button class="textBtn quickDetail" data-cat="Treats" data-desc="Warm brownie bites, vanilla scoop and berries." data-img="assets/Brownie_bite_with_vanilla_yoghurt_6aceeeb1_2K.jpg" data-name="Brownie &amp; Berries" data-price="₦4,600">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Treats"><img alt="Cookie &amp; Cream" src="assets/Cookie_dessert_plate_photograph_4878f2e2_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Treats</span><strong>₦4,500</strong></div><h3>Cookie &amp; Cream</h3><p>Oat-chocolate cookies, vanilla scoop and strawberries.</p><button class="textBtn quickDetail" data-cat="Treats" data-desc="Oat-chocolate cookies, vanilla scoop and strawberries." data-img="assets/Cookie_dessert_plate_photograph_4878f2e2_2K.jpg" data-name="Cookie &amp; Cream" data-price="₦4,500">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Treats"><img alt="Banana Split" src="assets/Banana_split_in_ceramic_bowl_8729d561_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Treats</span><strong>₦4,800</strong></div><h3>Banana Split</h3><p>Banana, two scoops, berries, granola and chocolate drizzle.</p><button class="textBtn quickDetail" data-cat="Treats" data-desc="Banana, two scoops, berries, granola and chocolate drizzle." data-img="assets/Banana_split_in_ceramic_bowl_8729d561_2K.jpg" data-name="Banana Split" data-price="₦4,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Drinks"><img alt="Pink Pop" src="assets/Strawberry_milkshake_on_tabletop_91f6608b_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Drinks</span><strong>₦3,600</strong></div><h3>Pink Pop</h3><p>Strawberry, banana and yoghurt smoothie.</p><button class="textBtn quickDetail" data-cat="Drinks" data-desc="Strawberry, banana and yoghurt smoothie." data-img="assets/Strawberry_milkshake_on_tabletop_91f6608b_2K.jpg" data-name="Pink Pop" data-price="₦3,600">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Drinks"><img alt="Mango Glow" src="assets/Mango_smoothie_on_table_e7395de6_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Drinks</span><strong>₦3,600</strong></div><h3>Mango Glow</h3><p>Mango, pineapple and orange smoothie.</p><button class="textBtn quickDetail" data-cat="Drinks" data-desc="Mango, pineapple and orange smoothie." data-img="assets/Mango_smoothie_on_table_e7395de6_2K.jpg" data-name="Mango Glow" data-price="₦3,600">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Drinks"><img alt="Berry Burst" src="assets/Berry_smoothie_on_table_8bfc1b41_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Drinks</span><strong>₦3,600</strong></div><h3>Berry Burst</h3><p>Mixed berry and yoghurt smoothie.</p><button class="textBtn quickDetail" data-cat="Drinks" data-desc="Mixed berry and yoghurt smoothie." data-img="assets/Berry_smoothie_on_table_8bfc1b41_2K.jpg" data-name="Berry Burst" data-price="₦3,600">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Drinks"><img alt="Choco-Nana" src="assets/Choco-Nana_smoothie_menu_photograph_a7983355_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Drinks</span><strong>₦3,800</strong></div><h3>Choco-Nana</h3><p>Banana, cocoa, oats and milk.</p><button class="textBtn quickDetail" data-cat="Drinks" data-desc="Banana, cocoa, oats and milk." data-img="assets/Choco-Nana_smoothie_menu_photograph_a7983355_2K.jpg" data-name="Choco-Nana" data-price="₦3,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-ups"><img alt="Smoky Jollof Plate" src="assets/Jollof_rice_meal_on_plate_81d9f198_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-ups</span><strong>₦11,500</strong></div><h3>Smoky Jollof Plate</h3><p>Smoky jollof, grilled chicken, plantain and slaw.</p><button class="textBtn quickDetail" data-cat="Grown-ups" data-desc="Smoky jollof, grilled chicken, plantain and slaw." data-img="assets/Jollof_rice_meal_on_plate_81d9f198_2K.jpg" data-name="Smoky Jollof Plate" data-price="₦11,500">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-ups"><img alt="Lagos Breakfast" src="assets/Lagos_Breakfast_brunch_menu_phot…_b75fac3c_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-ups</span><strong>₦12,500</strong></div><h3>Lagos Breakfast</h3><p>Eggs, chicken sausages, mushrooms, beans, avocado and toast.</p><button class="textBtn quickDetail" data-cat="Grown-ups" data-desc="Eggs, chicken sausages, mushrooms, beans, avocado and toast." data-img="assets/Lagos_Breakfast_brunch_menu_phot…_b75fac3c_2K.jpg" data-name="Lagos Breakfast" data-price="₦12,500">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-ups"><img alt="Chicken Pesto Sandwich" src="assets/Chicken_pesto_sandwich_on_plate_76a77a29_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-ups</span><strong>₦9,800</strong></div><h3>Chicken Pesto Sandwich</h3><p>Toasted pesto chicken sandwich, salad and wedges.</p><button class="textBtn quickDetail" data-cat="Grown-ups" data-desc="Toasted pesto chicken sandwich, salad and wedges." data-img="assets/Chicken_pesto_sandwich_on_plate_76a77a29_2K.jpg" data-name="Chicken Pesto Sandwich" data-price="₦9,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-ups"><img alt="Suya Chicken Wrap" src="assets/Suya_chicken_wrap_on_plate_216c9bea_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-ups</span><strong>₦9,500</strong></div><h3>Suya Chicken Wrap</h3><p>Spiced chicken wrap with crunchy slaw and sweet potato wedges.</p><button class="textBtn quickDetail" data-cat="Grown-ups" data-desc="Spiced chicken wrap with crunchy slaw and sweet potato wedges." data-img="assets/Suya_chicken_wrap_on_plate_216c9bea_2K.jpg" data-name="Suya Chicken Wrap" data-price="₦9,500">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-ups"><img alt="Salmon Grain Bowl" src="assets/Salmon_rice_bowl_photograph_f5281616_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-ups</span><strong>₦13,800</strong></div><h3>Salmon Grain Bowl</h3><p>Glazed salmon, brown rice, avocado, edamame and cucumber.</p><button class="textBtn quickDetail" data-cat="Grown-ups" data-desc="Glazed salmon, brown rice, avocado, edamame and cucumber." data-img="assets/Salmon_rice_bowl_photograph_f5281616_2K.jpg" data-name="Salmon Grain Bowl" data-price="₦13,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-ups"><img alt="Garden Pasta" src="assets/Pasta_dish_photograph_in_bowl_5f870f8f_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-ups</span><strong>₦10,800</strong></div><h3>Garden Pasta</h3><p>Chicken, roasted vegetables, tomato, basil and parmesan.</p><button class="textBtn quickDetail" data-cat="Grown-ups" data-desc="Chicken, roasted vegetables, tomato, basil and parmesan." data-img="assets/Pasta_dish_photograph_in_bowl_5f870f8f_2K.jpg" data-name="Garden Pasta" data-price="₦10,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-up drinks"><img alt="Hibiscus Cooler" src="assets/Hibiscus_cooler_drink_on_table_5071fcf5_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-up drinks</span><strong>₦3,800</strong></div><h3>Hibiscus Cooler</h3><p>Chilled hibiscus, watermelon, lime and mint.</p><button class="textBtn quickDetail" data-cat="Grown-up drinks" data-desc="Chilled hibiscus, watermelon, lime and mint." data-img="assets/Hibiscus_cooler_drink_on_table_5071fcf5_2K.jpg" data-name="Hibiscus Cooler" data-price="₦3,800">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-up drinks"><img alt="Iced Latte" src="assets/Iced_latte_on_tabletop_42ba4408_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-up drinks</span><strong>₦4,200</strong></div><h3>Iced Latte</h3><p>Espresso over cold milk and ice.</p><button class="textBtn quickDetail" data-cat="Grown-up drinks" data-desc="Espresso over cold milk and ice." data-img="assets/Iced_latte_on_tabletop_42ba4408_2K.jpg" data-name="Iced Latte" data-price="₦4,200">View meal details →</button></div></article><article class="card menuCard reveal" data-category="Grown-up drinks"><img alt="Flat White" src="assets/Ceramic_cup_of_flat_white_2e5cc113_2K.jpg"/><div class="cardBody"><div class="menuMeta"><span>Grown-up drinks</span><strong>₦4,000</strong></div><h3>Flat White</h3><p>Double espresso with silky steamed milk.</p><button class="textBtn quickDetail" data-cat="Grown-up drinks" data-desc="Double espresso with silky steamed milk." data-img="assets/Ceramic_cup_of_flat_white_2e5cc113_2K.jpg" data-name="Flat White" data-price="₦4,000">View meal details →</button></div></article></div></div></section><section class="mintSection"><div class="wrap split"><div><div class="eyebrow">For grown-ups too</div><h2 class="display">You do not have to eat from the kids’ menu.</h2><p>Parents and carers get proper café food, coffee and calmer flavours while the little ones have their own menu.</p></div><img src="assets/Breakfast_table_spread_with_dishes_9d6d1847_2K.jpg"/></div></section>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Menu | Littles Café</title>
+    <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="spotlight" id="holidaySpotlight">
+        <div class="wrap spotlightIn"><span><strong>Christmas specials coming soon.</strong> Be first to hear when they
+                land.</span><button class="waitlistBtn" type="button" id="waitlistOpen">Join the
+                waitlist</button><button class="spotlightClose" type="button"
+                aria-label="Close Christmas specials banner">×</button></div>
+    </div>
+    <div class="waitlistModal" id="waitlistModal" aria-hidden="true">
+        <div class="waitlistCard"><button class="waitlistClose" type="button" aria-label="Close waitlist">×</button>
+            <div class="eyebrow">Christmas at Littles</div>
+            <h2>Join the waitlist.</h2>
+            <p>We’ll let you know when the Christmas specials are ready.</p>
+            <form id="waitlistForm"><label>Email address<input required type="email" name="email"
+                        placeholder="you@example.com"></label><button class="btn" type="submit">Join waitlist</button>
+            </form>
+            <div class="waitlistSuccess" hidden>
+                <h3>You’re on the list ✨</h3>
+                <p>We’ll save your spot for the Christmas specials announcement.</p>
+            </div>
+        </div>
+    </div>
+    <header class="nav">
+        <div class="wrap navin"><a class="logo" href="index.html"><img src="assets/Littles cafe logo .png" /></a>
+            <nav class="links"><a href="menu.html">Menu</a><a href="play.html">Play</a><a
+                    href="activities.html">Activities</a><a href="shop.html">Shop</a><a href="about.html">About</a><a
+                    class="btn" href="visit.html">Plan Your Visit</a></nav><button class="menuBtn">☰</button>
+        </div>
+    </header>
+    <main>
+        <div class="colourHero tomatoHero">
+            <div class="wrap">
+                <div class="eyebrow">The menu</div>
+                <h1>Little appetites. Big choice.</h1>
+                <p>Food children recognise, with playful details, balanced sides and grown-up options for the people who
+                    brought them.</p>
+            </div>
+        </div>
+        <section>
+            <div class="wrap">
+                <div class="filter" id="menuFilter"><button class="chip active" data-filter="All">All</button><button
+                        class="chip" data-filter="Breakfast">Breakfast</button><button class="chip"
+                        data-filter="Mains">Mains</button><button class="chip" data-filter="Dips">Dips</button><button
+                        class="chip" data-filter="Small bites">Small bites</button><button class="chip"
+                        data-filter="Treats">Treats</button><button class="chip"
+                        data-filter="Drinks">Drinks</button><button class="chip"
+                        data-filter="Grown-ups">Grown-ups</button><button class="chip"
+                        data-filter="Grown-up drinks">Grown-up drinks</button></div>
+                <div class="grid3" id="menuGrid">
+                    <article class="card menuCard reveal" data-category="Breakfast"><img alt="Happy Waffle"
+                            src="assets/Sponge_waffle_with_fruit_and_cd254bee_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Breakfast</span><strong>₦5,800</strong></div>
+                            <h3>Happy Waffle</h3>
+                            <p>Golden waffle, berries, banana and yoghurt.</p><button class="textBtn quickDetail"
+                                data-cat="Breakfast" data-desc="Golden waffle, berries, banana and yoghurt."
+                                data-img="assets/Sponge_waffle_with_fruit_and_cd254bee_2K.jpg" data-name="Happy Waffle"
+                                data-price="₦5,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Breakfast"><img alt="Sunshine Omelette"
+                            src="assets/Creating_periwinkle_blue_omelett…_49cdd772_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Breakfast</span><strong>₦5,400</strong></div>
+                            <h3>Sunshine Omelette</h3>
+                            <p>Soft veggie omelette, toast fingers, avocado and berries.</p><button
+                                class="textBtn quickDetail" data-cat="Breakfast"
+                                data-desc="Soft veggie omelette, toast fingers, avocado and berries."
+                                data-img="assets/Creating_periwinkle_blue_omelett…_49cdd772_2K.jpg"
+                                data-name="Sunshine Omelette" data-price="₦5,400">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Breakfast"><img alt="Pancake Pops"
+                            src="assets/Pancake_pops_on_plate_75456617_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Breakfast</span><strong>₦4,800</strong></div>
+                            <h3>Pancake Pops</h3>
+                            <p>Mini pancake pops with fruit and yoghurt dip.</p><button class="textBtn quickDetail"
+                                data-cat="Breakfast" data-desc="Mini pancake pops with fruit and yoghurt dip."
+                                data-img="assets/Pancake_pops_on_plate_75456617_2K.jpg" data-name="Pancake Pops"
+                                data-price="₦4,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Breakfast"><img alt="Egg &amp; Veggie Muffins"
+                            src="assets/Egg_muffins_and_toast_breakfast_03a15fa3_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Breakfast</span><strong>₦5,200</strong></div>
+                            <h3>Egg &amp; Veggie Muffins</h3>
+                            <p>Baked egg muffins, fruit and star toast.</p><button class="textBtn quickDetail"
+                                data-cat="Breakfast" data-desc="Baked egg muffins, fruit and star toast."
+                                data-img="assets/Egg_muffins_and_toast_breakfast_03a15fa3_2K.jpg"
+                                data-name="Egg &amp; Veggie Muffins" data-price="₦5,200">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Mains"><img alt="Little Bear Burger"
+                            src="assets/Bear burger.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Mains</span><strong>₦7,500</strong></div>
+                            <h3>Little Bear Burger</h3>
+                            <p>Grilled chicken burger, wedges and crunchy veg.</p><button class="textBtn quickDetail"
+                                data-cat="Mains" data-desc="Grilled chicken burger, wedges and crunchy veg."
+                                data-img="assets/Bear burger.jpg" data-name="Little Bear Burger"
+                                data-price="₦7,500">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Mains"><img alt="Jollof &amp; Chicken"
+                            src="assets/Jollof_rice_on_blue_plate_f118d44a_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Mains</span><strong>₦7,000</strong></div>
+                            <h3>Jollof &amp; Chicken</h3>
+                            <p>Jollof rice, grilled chicken and sweet vegetables.</p><button class="textBtn quickDetail"
+                                data-cat="Mains" data-desc="Jollof rice, grilled chicken and sweet vegetables."
+                                data-img="assets/Jollof_rice_on_blue_plate_f118d44a_2K.jpg"
+                                data-name="Jollof &amp; Chicken" data-price="₦7,000">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Mains"><img alt="Rainbow Pasta"
+                            src="assets/Green_bowl_with_pasta_dish_e035056a_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Mains</span><strong>₦6,800</strong></div>
+                            <h3>Rainbow Pasta</h3>
+                            <p>Tri-colour pasta, tomato vegetables and chicken meatballs.</p><button
+                                class="textBtn quickDetail" data-cat="Mains"
+                                data-desc="Tri-colour pasta, tomato vegetables and chicken meatballs."
+                                data-img="assets/Green_bowl_with_pasta_dish_e035056a_2K.jpg" data-name="Rainbow Pasta"
+                                data-price="₦6,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Mains"><img alt="Chicken Pockets"
+                            src="assets/Chicken_pockets_on_ceramic_plate_c0315cf4_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Mains</span><strong>₦6,500</strong></div>
+                            <h3>Chicken Pockets</h3>
+                            <p>Wholegrain pockets with chicken, avocado, corn and vegetables.</p><button
+                                class="textBtn quickDetail" data-cat="Mains"
+                                data-desc="Wholegrain pockets with chicken, avocado, corn and vegetables."
+                                data-img="assets/Chicken_pockets_on_ceramic_plate_c0315cf4_2K.jpg"
+                                data-name="Chicken Pockets" data-price="₦6,500">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Mains"><img alt="Garden Pizza"
+                            src="assets/Mini_pizza_on_plate_d11b4d19_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Mains</span><strong>₦6,900</strong></div>
+                            <h3>Garden Pizza</h3>
+                            <p>Kid-sized vegetable and chicken pizza.</p><button class="textBtn quickDetail"
+                                data-cat="Mains" data-desc="Kid-sized vegetable and chicken pizza."
+                                data-img="assets/Mini_pizza_on_plate_d11b4d19_2K.jpg" data-name="Garden Pizza"
+                                data-price="₦6,900">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Dips"><img alt="Yammy Sticks"
+                            src="assets/Arranging_yam_sticks_and_food_4e1871d6_2K(2).jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Dips</span><strong>₦5,900</strong></div>
+                            <h3>Yammy Sticks</h3>
+                            <p>Crispy yam sticks, chicken bites, corn and tomato dip.</p><button
+                                class="textBtn quickDetail" data-cat="Dips"
+                                data-desc="Crispy yam sticks, chicken bites, corn and tomato dip."
+                                data-img="assets/Arranging_yam_sticks_and_food_4e1871d6_2K(2).jpg"
+                                data-name="Yammy Sticks" data-price="₦5,900">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Dips"><img alt="Dodo Dippers"
+                            src="assets/Food_arrangement_on_ceramic_plate_b1e52f21_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Dips</span><strong>₦5,800</strong></div>
+                            <h3>Dodo Dippers</h3>
+                            <p>Golden plantain dippers with chicken and two dips.</p><button class="textBtn quickDetail"
+                                data-cat="Dips" data-desc="Golden plantain dippers with chicken and two dips."
+                                data-img="assets/Food_arrangement_on_ceramic_plate_b1e52f21_2K.jpg"
+                                data-name="Dodo Dippers" data-price="₦5,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Dips"><img alt="Veggie Pops"
+                            src="assets/Sweetcorn_flowers_with_tomato_dip_8f00ccd3_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Dips</span><strong>₦3,800</strong></div>
+                            <h3>Veggie Pops</h3>
+                            <p>Baked sweetcorn and vegetable bites with yoghurt-herb dip.</p><button
+                                class="textBtn quickDetail" data-cat="Dips"
+                                data-desc="Baked sweetcorn and vegetable bites with yoghurt-herb dip."
+                                data-img="assets/Sweetcorn_flowers_with_tomato_dip_8f00ccd3_2K.jpg"
+                                data-name="Veggie Pops" data-price="₦3,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Dips"><img alt="Little Dip Board"
+                            src="assets/Platter_of_dips_with_pita_a3852512_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Dips</span><strong>₦5,200</strong></div>
+                            <h3>Little Dip Board</h3>
+                            <p>Pita, veggie bites, plantain and three colourful dips.</p><button
+                                class="textBtn quickDetail" data-cat="Dips"
+                                data-desc="Pita, veggie bites, plantain and three colourful dips."
+                                data-img="assets/Platter_of_dips_with_pita_a3852512_2K.jpg" data-name="Little Dip Board"
+                                data-price="₦5,200">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Small bites"><img alt="Cheesy Dodo Bites"
+                            src="assets/Cheesy_Dodo_Bites_with_dip_95b1b89f_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Small bites</span><strong>₦3,600</strong></div>
+                            <h3>Cheesy Dodo Bites</h3>
+                            <p>Plantain rounds with a warm cheesy centre.</p><button class="textBtn quickDetail"
+                                data-cat="Small bites" data-desc="Plantain rounds with a warm cheesy centre."
+                                data-img="assets/Cheesy_Dodo_Bites_with_dip_95b1b89f_2K.jpg"
+                                data-name="Cheesy Dodo Bites" data-price="₦3,600">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Small bites"><img alt="Mini Churros"
+                            src="assets/Churros_served_with_dipping_sauces_9ace0aa6_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Small bites</span><strong>₦3,900</strong></div>
+                            <h3>Mini Churros</h3>
+                            <p>Cinnamon churro bites with chocolate and berry yoghurt dips.</p><button
+                                class="textBtn quickDetail" data-cat="Small bites"
+                                data-desc="Cinnamon churro bites with chocolate and berry yoghurt dips."
+                                data-img="assets/Churros_served_with_dipping_sauces_9ace0aa6_2K.jpg"
+                                data-name="Mini Churros" data-price="₦3,900">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Small bites"><img alt="Fruit Pops"
+                            src="assets/Fruit_pops_on_plate_98fecf8f_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Small bites</span><strong>₦3,200</strong></div>
+                            <h3>Fruit Pops</h3>
+                            <p>Frozen real-fruit pops in three flavours.</p><button class="textBtn quickDetail"
+                                data-cat="Small bites" data-desc="Frozen real-fruit pops in three flavours."
+                                data-img="assets/Fruit_pops_on_plate_98fecf8f_2K.jpg" data-name="Fruit Pops"
+                                data-price="₦3,200">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Treats"><img alt="Mini Donuts"
+                            src="assets/Mini_donuts_on_ceramic_plate_87b41558_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Treats</span><strong>₦4,200</strong></div>
+                            <h3>Mini Donuts</h3>
+                            <p>A colourful four-donut plate.</p><button class="textBtn quickDetail" data-cat="Treats"
+                                data-desc="A colourful four-donut plate."
+                                data-img="assets/Mini_donuts_on_ceramic_plate_87b41558_2K.jpg" data-name="Mini Donuts"
+                                data-price="₦4,200">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Treats"><img alt="Brownie &amp; Berries"
+                            src="assets/Brownie_bite_with_vanilla_yoghurt_6aceeeb1_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Treats</span><strong>₦4,600</strong></div>
+                            <h3>Brownie &amp; Berries</h3>
+                            <p>Warm brownie bites, vanilla scoop and berries.</p><button class="textBtn quickDetail"
+                                data-cat="Treats" data-desc="Warm brownie bites, vanilla scoop and berries."
+                                data-img="assets/Brownie_bite_with_vanilla_yoghurt_6aceeeb1_2K.jpg"
+                                data-name="Brownie &amp; Berries" data-price="₦4,600">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Treats"><img alt="Cookie &amp; Cream"
+                            src="assets/Cookie_dessert_plate_photograph_4878f2e2_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Treats</span><strong>₦4,500</strong></div>
+                            <h3>Cookie &amp; Cream</h3>
+                            <p>Oat-chocolate cookies, vanilla scoop and strawberries.</p><button
+                                class="textBtn quickDetail" data-cat="Treats"
+                                data-desc="Oat-chocolate cookies, vanilla scoop and strawberries."
+                                data-img="assets/Cookie_dessert_plate_photograph_4878f2e2_2K.jpg"
+                                data-name="Cookie &amp; Cream" data-price="₦4,500">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Treats"><img alt="Banana Split"
+                            src="assets/Banana_split_in_ceramic_bowl_8729d561_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Treats</span><strong>₦4,800</strong></div>
+                            <h3>Banana Split</h3>
+                            <p>Banana, two scoops, berries, granola and chocolate drizzle.</p><button
+                                class="textBtn quickDetail" data-cat="Treats"
+                                data-desc="Banana, two scoops, berries, granola and chocolate drizzle."
+                                data-img="assets/Banana_split_in_ceramic_bowl_8729d561_2K.jpg" data-name="Banana Split"
+                                data-price="₦4,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Drinks"><img alt="Pink Pop"
+                            src="assets/Strawberry_milkshake_on_tabletop_91f6608b_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Drinks</span><strong>₦3,600</strong></div>
+                            <h3>Pink Pop</h3>
+                            <p>Strawberry, banana and yoghurt smoothie.</p><button class="textBtn quickDetail"
+                                data-cat="Drinks" data-desc="Strawberry, banana and yoghurt smoothie."
+                                data-img="assets/Strawberry_milkshake_on_tabletop_91f6608b_2K.jpg" data-name="Pink Pop"
+                                data-price="₦3,600">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Drinks"><img alt="Mango Glow"
+                            src="assets/Mango_smoothie_on_table_e7395de6_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Drinks</span><strong>₦3,600</strong></div>
+                            <h3>Mango Glow</h3>
+                            <p>Mango, pineapple and orange smoothie.</p><button class="textBtn quickDetail"
+                                data-cat="Drinks" data-desc="Mango, pineapple and orange smoothie."
+                                data-img="assets/Mango_smoothie_on_table_e7395de6_2K.jpg" data-name="Mango Glow"
+                                data-price="₦3,600">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Drinks"><img alt="Berry Burst"
+                            src="assets/Berry_smoothie_on_table_8bfc1b41_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Drinks</span><strong>₦3,600</strong></div>
+                            <h3>Berry Burst</h3>
+                            <p>Mixed berry and yoghurt smoothie.</p><button class="textBtn quickDetail"
+                                data-cat="Drinks" data-desc="Mixed berry and yoghurt smoothie."
+                                data-img="assets/Berry_smoothie_on_table_8bfc1b41_2K.jpg" data-name="Berry Burst"
+                                data-price="₦3,600">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Drinks"><img alt="Choco-Nana"
+                            src="assets/Choco-Nana_smoothie_menu_photograph_a7983355_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Drinks</span><strong>₦3,800</strong></div>
+                            <h3>Choco-Nana</h3>
+                            <p>Banana, cocoa, oats and milk.</p><button class="textBtn quickDetail" data-cat="Drinks"
+                                data-desc="Banana, cocoa, oats and milk."
+                                data-img="assets/Choco-Nana_smoothie_menu_photograph_a7983355_2K.jpg"
+                                data-name="Choco-Nana" data-price="₦3,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-ups"><img alt="Smoky Jollof Plate"
+                            src="assets/Jollof_rice_meal_on_plate_81d9f198_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-ups</span><strong>₦11,500</strong></div>
+                            <h3>Smoky Jollof Plate</h3>
+                            <p>Smoky jollof, grilled chicken, plantain and slaw.</p><button class="textBtn quickDetail"
+                                data-cat="Grown-ups" data-desc="Smoky jollof, grilled chicken, plantain and slaw."
+                                data-img="assets/Jollof_rice_meal_on_plate_81d9f198_2K.jpg"
+                                data-name="Smoky Jollof Plate" data-price="₦11,500">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-ups"><img alt="Lagos Breakfast"
+                            src="assets/Lagos_Breakfast_brunch_menu_phot…_b75fac3c_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-ups</span><strong>₦12,500</strong></div>
+                            <h3>Lagos Breakfast</h3>
+                            <p>Eggs, chicken sausages, mushrooms, beans, avocado and toast.</p><button
+                                class="textBtn quickDetail" data-cat="Grown-ups"
+                                data-desc="Eggs, chicken sausages, mushrooms, beans, avocado and toast."
+                                data-img="assets/Lagos_Breakfast_brunch_menu_phot…_b75fac3c_2K.jpg"
+                                data-name="Lagos Breakfast" data-price="₦12,500">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-ups"><img alt="Chicken Pesto Sandwich"
+                            src="assets/Chicken_pesto_sandwich_on_plate_76a77a29_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-ups</span><strong>₦9,800</strong></div>
+                            <h3>Chicken Pesto Sandwich</h3>
+                            <p>Toasted pesto chicken sandwich, salad and wedges.</p><button class="textBtn quickDetail"
+                                data-cat="Grown-ups" data-desc="Toasted pesto chicken sandwich, salad and wedges."
+                                data-img="assets/Chicken_pesto_sandwich_on_plate_76a77a29_2K.jpg"
+                                data-name="Chicken Pesto Sandwich" data-price="₦9,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-ups"><img alt="Suya Chicken Wrap"
+                            src="assets/Suya_chicken_wrap_on_plate_216c9bea_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-ups</span><strong>₦9,500</strong></div>
+                            <h3>Suya Chicken Wrap</h3>
+                            <p>Spiced chicken wrap with crunchy slaw and sweet potato wedges.</p><button
+                                class="textBtn quickDetail" data-cat="Grown-ups"
+                                data-desc="Spiced chicken wrap with crunchy slaw and sweet potato wedges."
+                                data-img="assets/Suya_chicken_wrap_on_plate_216c9bea_2K.jpg"
+                                data-name="Suya Chicken Wrap" data-price="₦9,500">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-ups"><img alt="Salmon Grain Bowl"
+                            src="assets/Salmon_rice_bowl_photograph_f5281616_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-ups</span><strong>₦13,800</strong></div>
+                            <h3>Salmon Grain Bowl</h3>
+                            <p>Glazed salmon, brown rice, avocado, edamame and cucumber.</p><button
+                                class="textBtn quickDetail" data-cat="Grown-ups"
+                                data-desc="Glazed salmon, brown rice, avocado, edamame and cucumber."
+                                data-img="assets/Salmon_rice_bowl_photograph_f5281616_2K.jpg"
+                                data-name="Salmon Grain Bowl" data-price="₦13,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-ups"><img alt="Garden Pasta"
+                            src="assets/Pasta_dish_photograph_in_bowl_5f870f8f_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-ups</span><strong>₦10,800</strong></div>
+                            <h3>Garden Pasta</h3>
+                            <p>Chicken, roasted vegetables, tomato, basil and parmesan.</p><button
+                                class="textBtn quickDetail" data-cat="Grown-ups"
+                                data-desc="Chicken, roasted vegetables, tomato, basil and parmesan."
+                                data-img="assets/Pasta_dish_photograph_in_bowl_5f870f8f_2K.jpg" data-name="Garden Pasta"
+                                data-price="₦10,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-up drinks"><img alt="Hibiscus Cooler"
+                            src="assets/Hibiscus_cooler_drink_on_table_5071fcf5_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-up drinks</span><strong>₦3,800</strong></div>
+                            <h3>Hibiscus Cooler</h3>
+                            <p>Chilled hibiscus, watermelon, lime and mint.</p><button class="textBtn quickDetail"
+                                data-cat="Grown-up drinks" data-desc="Chilled hibiscus, watermelon, lime and mint."
+                                data-img="assets/Hibiscus_cooler_drink_on_table_5071fcf5_2K.jpg"
+                                data-name="Hibiscus Cooler" data-price="₦3,800">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-up drinks"><img alt="Iced Latte"
+                            src="assets/Iced_latte_on_tabletop_42ba4408_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-up drinks</span><strong>₦4,200</strong></div>
+                            <h3>Iced Latte</h3>
+                            <p>Espresso over cold milk and ice.</p><button class="textBtn quickDetail"
+                                data-cat="Grown-up drinks" data-desc="Espresso over cold milk and ice."
+                                data-img="assets/Iced_latte_on_tabletop_42ba4408_2K.jpg" data-name="Iced Latte"
+                                data-price="₦4,200">View meal details →</button>
+                        </div>
+                    </article>
+                    <article class="card menuCard reveal" data-category="Grown-up drinks"><img alt="Flat White"
+                            src="assets/Ceramic_cup_of_flat_white_2e5cc113_2K.jpg" />
+                        <div class="cardBody">
+                            <div class="menuMeta"><span>Grown-up drinks</span><strong>₦4,000</strong></div>
+                            <h3>Flat White</h3>
+                            <p>Double espresso with silky steamed milk.</p><button class="textBtn quickDetail"
+                                data-cat="Grown-up drinks" data-desc="Double espresso with silky steamed milk."
+                                data-img="assets/Ceramic_cup_of_flat_white_2e5cc113_2K.jpg" data-name="Flat White"
+                                data-price="₦4,000">View meal details →</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="mintSection">
+            <div class="wrap split">
+                <div>
+                    <div class="eyebrow">For grown-ups too</div>
+                    <h2 class="display">You do not have to eat from the kids’ menu.</h2>
+                    <p>Parents and carers get proper café food, coffee and calmer flavours while the little ones have
+                        their own menu.</p>
+                </div><img src="assets/Breakfast_table_spread_with_dishes_9d6d1847_2K.jpg" />
+            </div>
+        </section>
 
 
 
@@ -12,4 +458,33 @@
 
 
 
-<div class="modal" id="mealModal"><div class="modalPanel"><button class="modalClose">×</button><div id="mealModalContent"></div></div></div></main><footer class="footer"><div class="wrap footerGrid"><div><img src="assets/Littles cafe logo .png"/><p>Good food, thoughtful play and family time, designed together.</p></div><div><h4>Explore</h4><a href="menu.html">Menu</a><a href="play.html">Play</a><a href="activities.html">Activities</a></div><div><h4>More Littles</h4><a href="shop.html">Shop</a><a href="about.html">About</a><a href="visit.html">Plan Your Visit</a></div><div><h4>Visit</h4><p>18 Mango Grove, Ikoyi, Lagos<br/>Tue–Fri 9am–7pm · Sat–Sun 8am–8pm<br/>+234 809 555 0188<br/>hello@littlescafe.ng</p></div></div></footer><script src="app.js"></script></body></html>
+        <div class="modal" id="mealModal">
+            <div class="modalPanel"><button class="modalClose">×</button>
+                <div id="mealModalContent"></div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="wrap footerGrid">
+            <div><img src="assets/Littles cafe logo .png" />
+                <p>Good food, thoughtful play and family time, designed together.</p>
+            </div>
+            <div>
+                <h4>Explore</h4><a href="menu.html">Menu</a><a href="play.html">Play</a><a
+                    href="activities.html">Activities</a>
+            </div>
+            <div>
+                <h4>More Littles</h4><a href="shop.html">Shop</a><a href="about.html">About</a><a href="visit.html">Plan
+                    Your Visit</a>
+            </div>
+            <div>
+                <h4>Visit</h4>
+                <p>18 Mango Grove, Ikoyi, Lagos<br />Tue–Fri 9am–7pm · Sat–Sun 8am–8pm<br />+234 809 555
+                    0188<br />hello@littlescafe.ng</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

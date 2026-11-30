@@ -1,1 +1,151 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Play | Littles Café</title><link rel="stylesheet" href="styles.css"></head><body><div class="spotlight" id="holidaySpotlight"><div class="wrap spotlightIn"><span><strong>Christmas specials coming soon.</strong> Be first to hear when they land.</span><button class="waitlistBtn" type="button" id="waitlistOpen">Join the waitlist</button><button class="spotlightClose" type="button" aria-label="Close Christmas specials banner">×</button></div></div><div class="waitlistModal" id="waitlistModal" aria-hidden="true"><div class="waitlistCard"><button class="waitlistClose" type="button" aria-label="Close waitlist">×</button><div class="eyebrow">Christmas at Littles</div><h2>Join the waitlist.</h2><p>We’ll let you know when the Christmas specials are ready.</p><form id="waitlistForm"><label>Email address<input required type="email" name="email" placeholder="you@example.com"></label><button class="btn" type="submit">Join waitlist</button></form><div class="waitlistSuccess" hidden><h3>You’re on the list ✨</h3><p>We’ll save your spot for the Christmas specials announcement.</p></div></div></div><header class="nav"><div class="wrap navin"><a class="logo" href="index.html"><img src="assets/Littles cafe logo .png"></a><nav class="links"><a href="menu.html">Menu</a><a href="play.html">Play</a><a href="activities.html">Activities</a><a href="shop.html">Shop</a><a href="about.html">About</a><a class="btn" href="visit.html">Plan Your Visit</a></nav><button class="menuBtn">☰</button></div></header><main><div class="colourHero periHero"><div class="wrap"><div class="eyebrow">Play at Littles</div><h1>Designed for more than keeping busy.</h1><p>Each room has a different purpose. Together they support movement, creativity, curiosity, language, independence and social learning.</p></div></div><section><div class="wrap"><article class="room reveal"><img src="assets/Children_playing_in_architectura…_a2776f24_2K(1).jpg"><div class="roomCopy"><div class="eyebrow">Move & connect · Ages 2–8</div><h2>Playroom</h2><p>Children climb, crawl, negotiate space, invent games and practise taking turns.</p><div class="learnTag">Learning through: Gross motor development · confidence · social play</div><a class="btn ghost" href="activities.html?space=playroom">See Playroom sessions</a></div></article><article class="room reveal"><img src="assets/Designing_children_library_inter…_6a9cde12_2K.jpg"><div class="roomCopy"><div class="eyebrow">Read & imagine · Ages 2–12</div><h2>Library</h2><p>A slower space for picture books, independent reading, story circles and conversations.</p><div class="learnTag">Learning through: Language · imagination · attention · belonging</div><a class="btn ghost" href="activities.html?space=library">See Library sessions</a></div></article><article class="room reveal"><img src="assets/Children_constructing_mechanisms…_a0d45b42_2K.jpg"><div class="roomCopy"><div class="eyebrow">Build & investigate · Ages 4–10</div><h2>The Lab</h2><p>Open-ended construction and guided STEM challenges encourage children to test ideas instead of chasing one right answer.</p><div class="learnTag">Learning through: Problem solving · systems thinking · persistence</div><a class="btn ghost" href="activities.html?space=lab">See The Lab sessions</a></div></article><article class="room reveal"><img src="assets/Children_making_crafts_in_studio_6660a72f_2K(1).jpg"><div class="roomCopy"><div class="eyebrow">Make & express · Ages 3–10</div><h2>The Studio</h2><p>Children explore materials, colour and form through art prompts that leave room for individual interpretation.</p><div class="learnTag">Learning through: Creativity · fine motor skills · self-expression</div><a class="btn ghost" href="activities.html?space=studio">See The Studio sessions</a></div></article><article class="room reveal"><img src="assets/Children_cooking_in_kitchen_studio_ae012113_2K(1).jpg"><div class="roomCopy"><div class="eyebrow">Cook & discover · Ages 4–10</div><h2>Littles Kitchen</h2><p>Child-sized stations turn recipes into hands-on lessons in measuring, sequencing, food literacy and independence.</p><div class="learnTag">Learning through: Sequencing · maths · sensory learning · independence</div><a class="btn ghost" href="activities.html?space=kitchen">See Littles Kitchen sessions</a></div></article></div></section><section class="sunSection"><div class="wrap"><div class="sectionHead"><div><div class="eyebrow">The learning design layer</div><h2>Play with intention, not pressure.</h2></div><p>Activities are guided enough to give children a useful challenge, but open enough for different ages, abilities and ways of participating.</p></div><div class="principles"><div><b>Choice</b><p>Children can enter an experience in different ways.</p></div><div><b>Make it visible</b><p>They build, cook, draw, talk, move and show what they understand.</p></div><div><b>Right-sized challenge</b><p>Facilitators adjust prompts instead of expecting identical outcomes.</p></div><div><b>Reflection</b><p>Questions help children notice what they tried and what changed.</p></div></div></div></section></main><footer class="footer"><div class="wrap footerGrid"><div><img src="assets/Littles cafe logo .png"><p>Good food, thoughtful play and family time, designed together.</p></div><div><h4>Explore</h4><a href="menu.html">Menu</a><a href="play.html">Play</a><a href="activities.html">Activities</a></div><div><h4>More Littles</h4><a href="shop.html">Shop</a><a href="about.html">About</a><a href="visit.html">Plan Your Visit</a></div><div><h4>Visit</h4><p>18 Mango Grove, Ikoyi, Lagos<br>Tue–Fri 9am–7pm · Sat–Sun 8am–8pm<br>+234 809 555 0188<br>hello@littlescafe.ng</p></div></div></footer><script src="app.js"></script></body></html>
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Play | Littles Café</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="spotlight" id="holidaySpotlight">
+        <div class="wrap spotlightIn"><span><strong>Christmas specials coming soon.</strong> Be first to hear when they
+                land.</span><button class="waitlistBtn" type="button" id="waitlistOpen">Join the
+                waitlist</button><button class="spotlightClose" type="button"
+                aria-label="Close Christmas specials banner">×</button></div>
+    </div>
+    <div class="waitlistModal" id="waitlistModal" aria-hidden="true">
+        <div class="waitlistCard"><button class="waitlistClose" type="button" aria-label="Close waitlist">×</button>
+            <div class="eyebrow">Christmas at Littles</div>
+            <h2>Join the waitlist.</h2>
+            <p>We’ll let you know when the Christmas specials are ready.</p>
+            <form id="waitlistForm"><label>Email address<input required type="email" name="email"
+                        placeholder="you@example.com"></label><button class="btn" type="submit">Join waitlist</button>
+            </form>
+            <div class="waitlistSuccess" hidden>
+                <h3>You’re on the list ✨</h3>
+                <p>We’ll save your spot for the Christmas specials announcement.</p>
+            </div>
+        </div>
+    </div>
+    <header class="nav">
+        <div class="wrap navin"><a class="logo" href="index.html"><img src="assets/Littles cafe logo .png"></a>
+            <nav class="links"><a href="menu.html">Menu</a><a href="play.html">Play</a><a
+                    href="activities.html">Activities</a><a href="shop.html">Shop</a><a href="about.html">About</a><a
+                    class="btn" href="visit.html">Plan Your Visit</a></nav><button class="menuBtn">☰</button>
+        </div>
+    </header>
+    <main>
+        <div class="colourHero periHero">
+            <div class="wrap">
+                <div class="eyebrow">Play at Littles</div>
+                <h1>Designed for more than keeping busy.</h1>
+                <p>Each room has a different purpose. Together they support movement, creativity, curiosity, language,
+                    independence and social learning.</p>
+            </div>
+        </div>
+        <section>
+            <div class="wrap">
+                <article class="room reveal"><img src="assets/Children_playing_in_architectura…_a2776f24_2K(1).jpg">
+                    <div class="roomCopy">
+                        <div class="eyebrow">Move & connect · Ages 2–8</div>
+                        <h2>Playroom</h2>
+                        <p>Children climb, crawl, negotiate space, invent games and practise taking turns.</p>
+                        <div class="learnTag">Learning through: Gross motor development · confidence · social play</div>
+                        <a class="btn ghost" href="activities.html?space=playroom">See Playroom sessions</a>
+                    </div>
+                </article>
+                <article class="room reveal"><img src="assets/Designing_children_library_inter…_6a9cde12_2K.jpg">
+                    <div class="roomCopy">
+                        <div class="eyebrow">Read & imagine · Ages 2–12</div>
+                        <h2>Library</h2>
+                        <p>A slower space for picture books, independent reading, story circles and conversations.</p>
+                        <div class="learnTag">Learning through: Language · imagination · attention · belonging</div><a
+                            class="btn ghost" href="activities.html?space=library">See Library sessions</a>
+                    </div>
+                </article>
+                <article class="room reveal"><img src="assets/Children_constructing_mechanisms…_a0d45b42_2K.jpg">
+                    <div class="roomCopy">
+                        <div class="eyebrow">Build & investigate · Ages 4–10</div>
+                        <h2>The Lab</h2>
+                        <p>Open-ended construction and guided STEM challenges encourage children to test ideas instead
+                            of chasing one right answer.</p>
+                        <div class="learnTag">Learning through: Problem solving · systems thinking · persistence</div><a
+                            class="btn ghost" href="activities.html?space=lab">See The Lab sessions</a>
+                    </div>
+                </article>
+                <article class="room reveal"><img src="assets/Children_making_crafts_in_studio_6660a72f_2K(1).jpg">
+                    <div class="roomCopy">
+                        <div class="eyebrow">Make & express · Ages 3–10</div>
+                        <h2>The Studio</h2>
+                        <p>Children explore materials, colour and form through art prompts that leave room for
+                            individual interpretation.</p>
+                        <div class="learnTag">Learning through: Creativity · fine motor skills · self-expression</div><a
+                            class="btn ghost" href="activities.html?space=studio">See The Studio sessions</a>
+                    </div>
+                </article>
+                <article class="room reveal"><img src="assets/Children_cooking_in_kitchen_studio_ae012113_2K(1).jpg">
+                    <div class="roomCopy">
+                        <div class="eyebrow">Cook & discover · Ages 4–10</div>
+                        <h2>Littles Kitchen</h2>
+                        <p>Child-sized stations turn recipes into hands-on lessons in measuring, sequencing, food
+                            literacy and independence.</p>
+                        <div class="learnTag">Learning through: Sequencing · maths · sensory learning · independence
+                        </div><a class="btn ghost" href="activities.html?space=kitchen">See Littles Kitchen sessions</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="sunSection">
+            <div class="wrap">
+                <div class="sectionHead">
+                    <div>
+                        <div class="eyebrow">The learning design layer</div>
+                        <h2>Play with intention, not pressure.</h2>
+                    </div>
+                    <p>Activities are guided enough to give children a useful challenge, but open enough for different
+                        ages, abilities and ways of participating.</p>
+                </div>
+                <div class="principles">
+                    <div><b>Choice</b>
+                        <p>Children can enter an experience in different ways.</p>
+                    </div>
+                    <div><b>Make it visible</b>
+                        <p>They build, cook, draw, talk, move and show what they understand.</p>
+                    </div>
+                    <div><b>Right-sized challenge</b>
+                        <p>Facilitators adjust prompts instead of expecting identical outcomes.</p>
+                    </div>
+                    <div><b>Reflection</b>
+                        <p>Questions help children notice what they tried and what changed.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footerGrid">
+            <div><img src="assets/Littles cafe logo .png">
+                <p>Good food, thoughtful play and family time, designed together.</p>
+            </div>
+            <div>
+                <h4>Explore</h4><a href="menu.html">Menu</a><a href="play.html">Play</a><a
+                    href="activities.html">Activities</a>
+            </div>
+            <div>
+                <h4>More Littles</h4><a href="shop.html">Shop</a><a href="about.html">About</a><a href="visit.html">Plan
+                    Your Visit</a>
+            </div>
+            <div>
+                <h4>Visit</h4>
+                <p>18 Mango Grove, Ikoyi, Lagos<br>Tue–Fri 9am–7pm · Sat–Sun 8am–8pm<br>+234 809 555
+                    0188<br>hello@littlescafe.ng</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>
